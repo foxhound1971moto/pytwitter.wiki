@@ -25,4 +25,15 @@ pyenv install 3.7.2
 ```
 WARNING: The Python bz2 extension was not compiled. Missing the bzip2 lib?
 Installed Python-3.7.2 to /home/ec2-user/.pyenv/versions/3.7.2
+
+■インストール完了後pyenvでインストールしたpythonを利用するように設定
+pyenv global 3.7.2
+
+```
+
+## 各種pip install
+pytwitter/conf/pip_requirements.txtを利用して一括インストール
+
+```
+pip install --require pip_requirements.txt 
 ```
