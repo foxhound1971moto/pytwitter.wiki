@@ -32,7 +32,7 @@ pyenv global 3.7.2
 ```
 
 ## 各種pip install
-pytwitter/conf/pip_requirements.txtを利用して一括インストール
+pytwitter/pip_requirements.txtを利用して一括インストール
 
 ```
 pip install --require pip_requirements.txt 
