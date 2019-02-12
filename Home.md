@@ -20,6 +20,9 @@ pyenv install --list
 pyenv install 3.7.2
 ```
 ■Installing Python-3.7.2... 暫く待つ
-```
 
+以下は無視
+```
+WARNING: The Python bz2 extension was not compiled. Missing the bzip2 lib?
+Installed Python-3.7.2 to /home/ec2-user/.pyenv/versions/3.7.2
 ```
