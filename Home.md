@@ -136,15 +136,13 @@ crontab ~/environment/pytwitter/conf/crontab_settings
 ```
 vi ~/environment/pytwitter/conf/crontab_settings
 
-----
+以下を記載してwq!
 MAILTO=""
 # updateESfromTimeLineを毎分で定期実行するcron例
 # /home/ec2-user/environment配下にpytwitterプロジェクトを配置した例
 
 # */1 * * * * ~/.pyenv/shims/python3.7 ~/environment/pytwitter/bin/updateESfromTimeLine.py
-----
 
-:wq
 ```
 
 ## 以上で設定は完了です。お疲れ様でした。
