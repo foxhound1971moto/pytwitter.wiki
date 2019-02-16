@@ -1,8 +1,9 @@
 # Dev Toolsでいろいろ試せる
-# Aggregation
+# Aggregationやrange、filterで役立ちそう
 * https://dev.classmethod.jp/server-side/elasticsearch/kibana-support-pipeline-aggregation/
 * https://qiita.com/NAO_MK2/items/650e4099ff1504b8a80f
 * https://www.elastic.co/guide/jp/elasticsearch/reference/current/gs-executing-aggregations.html
+* https://qiita.com/NAO_MK2/items/7cac185abe533b5d8ce4
 
 # 現在から24時間以内の集計
 * クエリ
