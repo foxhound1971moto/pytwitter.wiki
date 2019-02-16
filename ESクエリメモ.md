@@ -1,3 +1,4 @@
+# Dev Toolsでいろいろ試せる
 # Aggregation
 * https://dev.classmethod.jp/server-side/elasticsearch/kibana-support-pipeline-aggregation/
 * https://qiita.com/NAO_MK2/items/650e4099ff1504b8a80f
