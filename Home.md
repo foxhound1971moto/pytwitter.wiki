@@ -74,10 +74,10 @@ DEBUG=0
 # check_last_updated  : 前回取得idを参照するかどうか(true/flse)
 #
 max_count=200
-api_key=
-api_secret=
-access_token=
-access_token_secret=
+api_key=****
+api_secret=****
+access_token=****
+access_token_secret=****
 check_last_updated=True
 
 [elasticsearch]
