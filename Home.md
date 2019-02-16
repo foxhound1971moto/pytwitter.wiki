@@ -1,5 +1,10 @@
-Welcome to the pytwitter wiki!
+```
+本スクリプトは
+AWS上に作成したEC2インスタンスからAmazon ElasticSearch Serviceで作成したElasticSearchインスタンスに対して実行/検証しております。
+利用は自由ですが、利用に際していかなる責任を負いません。ご了承ください。
 
+以下に動作環境を構築した際のメモ書きを記載します
+```
 # 環境構築
 ## gitプロジェクトダウンロード
 EC2ユーザにログイン後本プロジェクトをgitから取得
