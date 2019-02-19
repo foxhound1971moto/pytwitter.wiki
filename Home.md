@@ -6,20 +6,35 @@ AWS上に作成したEC2インスタンスからAmazon ElasticSearch Serviceで�
 以下に動作環境を構築した際のメモ書きを記載します
 ```
 # 環境構築
+
 ## gitプロジェクトダウンロード
 EC2ユーザにログイン後本プロジェクトをgitから取得
 
+* git ssh key登録している場合はgit cloneで
 ```
 cd ~/environment
-git clone -b develop git@github.com:foxhound1971moto/pytwitter.git
-```
 
+■git ssh key登録している場合はgit cloneする
+git clone -b develop git@github.com:foxhound1971moto/pytwitter.git
+
+■していない場合はwgetでzipを取得して解凍
+wget https://github.com/foxhound1971moto/pytwitter/archive/develop.zip
+unzip develop.zip
+```
 ## pyenv install
 EC2ユーザにログイン後pyenvをgitから取得
 
 ```
 cd ~
+
+■git ssh key登録している場合はgit cloneする
 git clone git://github.com/yyuu/pyenv.git ~/.pyenv
+
+■していない場合はwgetでzipを取得して解凍
+wget https://github.com/pyenv/pyenv/archive/master.zip
+unzip master.zip -d .pyenv
+
+■以降共通
 echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bash_profile
 echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
 echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
