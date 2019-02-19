@@ -9,8 +9,6 @@ AWS上に作成したEC2インスタンスからAmazon ElasticSearch Serviceで�
 
 ## gitプロジェクトダウンロード
 EC2ユーザにログイン後本プロジェクトをgitから取得
-
-* git ssh key登録している場合はgit cloneで
 ```
 cd ~/environment
 
