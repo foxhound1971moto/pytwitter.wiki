@@ -145,17 +145,21 @@ less ~/environment/pytwitter/log/updateESfromTimeLine.log
 crontab ~/environment/pytwitter/conf/crontab_settings
 ```
 
-定期バッジを止めたい場合は以下のようにコメントアウトして上記を実行する
+定期バッジを止めたい場合は以下のようにコメントアウトして再実行
 ```
 vi ~/environment/pytwitter/conf/crontab_settings
 
 以下を記載してwq!
+
+-----
 MAILTO=""
 # updateESfromTimeLineを毎分で定期実行するcron例
 # /home/ec2-user/environment配下にpytwitterプロジェクトを配置した例
 
 # */1 * * * * ~/.pyenv/shims/python3.7 ~/environment/pytwitter/bin/updateESfromTimeLine.py
+-----
 
+crontab ~/environment/pytwitter/conf/crontab_settings
 ```
 
 ## 以上で設定は完了です。お疲れ様でした。
