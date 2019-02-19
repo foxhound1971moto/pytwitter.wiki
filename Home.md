@@ -61,7 +61,7 @@ pyenv global 3.7.2
 pytwitter/pip_requirements.txtを利用して一括インストール
 
 ```
-pip install --require ~/environment/pytwitter/pip_requirements.txt 
+pip install -r ~/environment/pytwitter/pip_requirements.txt 
 ```
 
 ## 設定ファイル編集
